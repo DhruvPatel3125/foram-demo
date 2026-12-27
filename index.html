@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Foram — Ahmedabad Food Blogger | Flavours Food</title>
+<meta name="description" content="Foram is an Ahmedabad food blogger sharing honest restaurant reviews, cafe finds and street-food reels. Open for restaurant reviews, food UGC, cafe promotions and event coverage.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Foram — Ahmedabad Food Blogger | Flavours Food">
+<meta property="og:description" content="Ahmedabad's tastiest corners, one reel at a time. Honest food reviews, cafe finds and street-food stories — open for collaborations.">
+<meta property="og:image" content="https://foram-demo.vercel.app/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Foram — Ahmedabad Food Blogger | Flavours Food">
+<meta name="twitter:description" content="Ahmedabad's tastiest corners, one reel at a time. Honest food reviews and cafe finds — open for collaborations.">
+<meta name="twitter:image" content="https://foram-demo.vercel.app/assets/og-image.jpg">
+<meta name="keywords" content="Foram, Flavours Food, Ahmedabad food blogger, food blogger Ahmedabad, restaurant reviews Ahmedabad, cafe promotion, food reels, food UGC, street food Ahmedabad, Gujarat food creator">
+<meta name="author" content="Foram">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://foram-demo.vercel.app/">
+<meta property="og:url" content="https://foram-demo.vercel.app/">
+<meta property="og:site_name" content="Foram — Flavours Food">
+<meta property="og:locale" content="en_IN">
+<meta name="theme-color" content="#FBF4EA">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Foram",
+  "jobTitle": "Food Blogger & Content Creator",
+  "description": "Ahmedabad food blogger sharing honest restaurant reviews, cafe finds and street-food reels across Instagram and YouTube.",
+  "url": "https://foram-demo.vercel.app/",
+  "image": "https://foram-demo.vercel.app/assets/og-image.jpg",
+  "address": { "@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressRegion": "Gujarat", "addressCountry": "IN" },
+  "sameAs": ["https://instagram.com/flavours_food_", "https://youtube.com/@flavours_food"],
+  "knowsAbout": ["Restaurant reviews", "Food reels", "Cafe promotions", "Street food", "Event coverage"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --bg:#FBF4EA; --ink:#2E1A12; --ink-soft:#7C5F52; --accent:#7C2128;
+    --accent-deep:#5E161D; --blush:#F3DFC8; --dark:#2A120E; --card:#FFFBF4;
+    --line:rgba(46,26,18,.13); --radius:20px;
+    --shadow:0 18px 40px -22px rgba(46,26,18,.4);
+    --ease:cubic-bezier(.22,.61,.36,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:'Manrope',system-ui,sans-serif;background:var(--bg);color:var(--ink);
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;line-height:1.12;font-weight:600}
+  img,video{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  .eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:#C2542B}
+  section{padding:64px 0}
+  .section-head{max-width:640px;margin-bottom:32px}
+  .section-head h2{font-size:32px;margin:8px 0 8px}
+  .section-head h2 em{font-style:italic;color:var(--accent)}
+  .section-head p{color:var(--ink-soft)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;
+    background:var(--accent);color:#FFF6EE;font-weight:800;font-size:1rem;
+    padding:14px 28px;border-radius:999px;box-shadow:0 14px 28px -14px rgba(124,33,40,.65);
+    transition:background .25s,transform .2s var(--ease)}
+  .btn:active{transform:scale(.97)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid rgba(46,26,18,.4);box-shadow:none}
+  .btn svg{width:18px;height:18px;flex:none}
+
+  /* Reveal motion (JS adds .rv; no-JS keeps content visible) */
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+  .rv.in{opacity:1;transform:none}
+
+  /* Header */
+  header{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .3s,box-shadow .3s}
+  header.scrolled{background:rgba(251,244,234,.88);backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+  .header-in{display:flex;align-items:center;justify-content:space-between;
+    padding-top:calc(14px + env(safe-area-inset-top));padding-bottom:14px}
+  .logo{font-family:'Fraunces',serif;font-size:26px;font-weight:700;line-height:1}
+  .logo span{color:#C2542B}
+  .menu-btn{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(255,253,251,.7);border:1px solid var(--line);transition:transform .2s var(--ease)}
+  .menu-btn:active{transform:scale(.94)}
+  .menu-btn svg{width:22px;height:22px}
+  .menu{position:fixed;inset:0;z-index:70;background:var(--dark);color:#F9E8D8;
+    display:flex;flex-direction:column;justify-content:center;padding:24px;
+    opacity:0;visibility:hidden;transform:translateY(-12px);
+    transition:opacity .4s var(--ease),transform .4s var(--ease),visibility .4s}
+  .menu.open{opacity:1;visibility:visible;transform:none}
+  .menu-close{position:absolute;top:calc(14px + env(safe-area-inset-top));right:20px;
+    width:48px;height:48px;border-radius:50%;border:1px solid rgba(249,232,216,.35);
+    display:grid;place-items:center;color:#F9E8D8}
+  .menu-close svg{width:20px;height:20px}
+  .menu nav{display:flex;flex-direction:column;gap:8px}
+  .menu nav a{font-family:'Fraunces',serif;font-size:40px;font-weight:600;line-height:1.25;
+    padding:6px 0;display:flex;align-items:baseline;gap:16px;
+    opacity:0;transform:translateY(16px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+  .menu.open nav a{opacity:1;transform:none}
+  .menu nav a small{font-family:'Manrope',sans-serif;font-size:.75rem;font-weight:800;
+    letter-spacing:.2em;color:#C2542B}
+  .menu .btn{margin-top:40px;align-self:flex-start}
+  .menu p{margin-top:24px;color:rgba(249,232,216,.65);font-size:.95rem}
+
+  /* Hero */
+  .hero{padding:calc(104px + env(safe-area-inset-top)) 0 64px;background:
+    radial-gradient(520px 360px at 92% -40px,rgba(243,223,200,.95),transparent 65%),
+    radial-gradient(440px 320px at -70px 34%,rgba(194,84,43,.14),transparent 65%)}
+  .hero-grid{display:grid;gap:40px;align-items:center}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:var(--blush);
+    border-radius:999px;padding:8px 16px;font-size:.82rem;font-weight:800;letter-spacing:.04em}
+  .badge i{width:8px;height:8px;border-radius:50%;background:#C2542B;flex:none}
+  .hero h1{font-size:56px;font-weight:700;margin:16px 0 8px;letter-spacing:-.01em}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero .role{font-size:1.1rem;font-weight:700;color:var(--ink-soft)}
+  .hero .intro{margin:16px 0 28px;max-width:520px;color:var(--ink-soft)}
+  .hero .tagline{font-family:"Fraunces",serif;font-style:italic;font-size:1.45rem;line-height:1.3;
+    color:var(--accent);margin:14px 0 0;max-width:520px}
+  .hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+  .hero .chips span{padding:7px 14px;border:1px solid var(--line);border-radius:999px;
+    font-size:.85rem;font-weight:600;color:var(--ink-soft);background:#FFFBF4}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-media{position:relative;justify-self:center;width:min(330px,84vw)}
+  .hero-media .frame{border-radius:28px;overflow:hidden;aspect-ratio:9/16;background:var(--blush);
+    box-shadow:0 36px 64px -24px rgba(94,22,29,.55);border:6px solid #FFFBF4}
+  .hero-media video{width:100%;height:100%;object-fit:cover}
+  .hero-media .float{position:absolute;left:-10px;bottom:28px;background:#FFFBF4;border-radius:16px;
+    padding:10px 16px;box-shadow:var(--shadow);font-size:.85rem;font-weight:800;line-height:1.35}
+  .hero-media .float small{display:block;font-weight:600;color:var(--ink-soft)}
+
+  /* Stats */
+  .stats{padding:0}
+  .stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 0}
+  .stat{text-align:center}
+  .stat b{font-family:'Fraunces',serif;font-size:36px;font-weight:700;display:block;line-height:1.05}
+  .stat span{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+
+  /* Marquee */
+  .marquee{background:var(--dark);color:#F9E8D8;overflow:hidden;padding:16px 0;margin-top:64px}
+  .marquee-track{display:flex;gap:48px;width:max-content;animation:scroll 44s linear infinite;
+    font-family:'Fraunces',serif;font-style:italic;font-size:1.1rem;white-space:nowrap}
+  .marquee-track span{display:flex;align-items:center;gap:48px}
+  .marquee-track svg{width:12px;height:12px;color:#C2542B;flex:none}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+
+  /* Featured work carousel */
+  .carousel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
+    padding:4px 20px 20px;margin-inline:-20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .carousel::-webkit-scrollbar{display:none}
+  .reel{position:relative;flex:0 0 72%;scroll-snap-align:start;border-radius:var(--radius);
+    overflow:hidden;aspect-ratio:9/16;background:var(--blush);box-shadow:var(--shadow);
+    transition:transform .2s var(--ease)}
+  .reel:active{transform:scale(.985)}
+  .reel video{width:100%;height:100%;object-fit:cover}
+  .reel::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;pointer-events:none;
+    background:linear-gradient(180deg,transparent,rgba(42,18,14,.6))}
+  .reel .tag{position:absolute;left:14px;bottom:14px;z-index:2;color:#FFF6EE;
+    font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+  .reel .sound{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;
+    background:rgba(42,18,14,.45);color:#FFF6EE;display:grid;place-items:center;
+    backdrop-filter:blur(4px);transition:transform .2s var(--ease)}
+  .reel .sound:active{transform:scale(.92)}
+  .reel .sound svg{width:19px;height:19px}
+  .work-note{margin-top:8px;color:var(--ink-soft);font-size:.95rem}
+  .work-note a{color:var(--accent);font-weight:800}
+
+  /* Services */
+  .services{background:linear-gradient(180deg,var(--bg),#F7E9D6)}
+  .services-grid{display:grid;gap:16px}
+  .service{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;box-shadow:0 12px 30px -24px rgba(46,26,18,.45);transition:transform .2s var(--ease)}
+  .service:active{transform:scale(.99)}
+  .service .num{font-family:'Fraunces',serif;font-style:italic;color:#C2542B;font-size:1.05rem;font-weight:600}
+  .service h3{font-size:24px;margin:10px 0 8px}
+  .service p{color:var(--ink-soft);font-size:.98rem}
+
+  /* Gallery masonry */
+  .masonry{columns:2;column-gap:14px}
+  .tile{break-inside:avoid;margin-bottom:14px;border-radius:var(--radius);overflow:hidden;
+    cursor:zoom-in;background:var(--blush);box-shadow:var(--shadow);position:relative;
+    transition:transform .2s var(--ease)}
+  .tile:active{transform:scale(.985)}
+  .tile img{width:100%;height:auto}
+  .tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;color:#FFF6EE;
+    font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;
+    background:linear-gradient(180deg,transparent,rgba(42,18,14,.6))}
+
+  /* About */
+  .about-grid{display:grid;gap:36px;align-items:center}
+  .about-media{border-radius:28px;overflow:hidden;aspect-ratio:3/4;background:var(--blush);
+    box-shadow:var(--shadow);width:min(420px,100%);justify-self:center}
+  .about-media img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+  .about h2{font-size:32px;margin:8px 0 16px}
+  .about p{color:var(--ink-soft);margin-bottom:16px;max-width:600px}
+  .about p strong{color:var(--ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .chip{display:inline-flex;align-items:center;gap:8px;background:var(--card);
+    border:1px solid var(--line);border-radius:999px;padding:10px 16px;
+    font-size:.9rem;font-weight:700;min-height:44px}
+  .chip svg{width:16px;height:16px;color:#C2542B;flex:none}
+
+  /* How to collaborate */
+  .steps{display:grid;gap:16px}
+  .step{display:flex;gap:20px;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);padding:28px;box-shadow:0 12px 30px -24px rgba(46,26,18,.45)}
+  .step .n{font-family:'Fraunces',serif;font-size:40px;font-weight:700;font-style:italic;
+    color:var(--accent);line-height:1;flex:none}
+  .step h3{font-size:22px;margin-bottom:6px}
+  .step p{color:var(--ink-soft);font-size:.98rem}
+
+  /* Final CTA */
+  .final{background:var(--dark);color:#F9E8D8;text-align:center;padding:80px 0}
+  .final .eyebrow{color:#E8A58F}
+  .final h2{font-size:40px;margin:12px auto 16px;max-width:640px}
+  .final h2 em{font-style:italic;color:#E8A58F}
+  .final p{color:rgba(249,232,216,.75);max-width:560px;margin:0 auto 32px}
+  .final .chips{justify-content:center;margin:0 0 36px}
+  .final .chip{background:transparent;border-color:rgba(249,232,216,.35);color:#F9E8D8}
+  .final .btn{font-size:1.05rem;padding:18px 40px;min-height:60px}
+
+  footer{padding:48px 0 calc(110px + env(safe-area-inset-bottom));text-align:center;
+    color:var(--ink-soft);font-size:.95rem}
+  footer .serif{font-size:28px;color:var(--ink);font-weight:700}
+  footer .serif span{color:#C2542B}
+  footer a{color:var(--accent);font-weight:800}
+  .demo-credit{margin-top:24px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+  .demo-credit b{color:var(--ink)}
+
+  /* Sticky bottom DM */
+  .sticky-dm{position:fixed;left:20px;right:20px;z-index:55;
+    bottom:calc(16px + env(safe-area-inset-bottom));
+    transform:translateY(120px);opacity:0;pointer-events:none;
+    transition:transform .45s var(--ease),opacity .45s var(--ease)}
+  .sticky-dm.show{transform:none;opacity:1;pointer-events:auto}
+  .sticky-dm .btn{width:100%;min-height:58px;font-size:1.05rem;
+    box-shadow:0 20px 36px -16px rgba(94,22,29,.7)}
+
+  /* Full-screen player + lightbox */
+  .overlay{position:fixed;inset:0;z-index:90;background:rgba(30,14,10,.94);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    display:none;align-items:center;justify-content:center}
+  .overlay.open{display:flex}
+  .player-frame{width:min(94vw,430px);aspect-ratio:9/16;max-height:88dvh;border-radius:24px;
+    overflow:hidden;background:#000;animation:pop .35s var(--ease)}
+  .player-frame video{width:100%;height:100%;object-fit:cover}
+  .overlay img.full{max-width:94vw;max-height:86dvh;border-radius:18px;animation:pop .35s var(--ease)}
+  @keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+  .ov-btn{position:absolute;width:52px;height:52px;border-radius:50%;z-index:2;
+    background:rgba(255,246,238,.12);color:#FFF6EE;display:grid;place-items:center;
+    border:1px solid rgba(255,246,238,.3);transition:transform .2s var(--ease)}
+  .ov-btn:active{transform:scale(.92)}
+  .ov-btn svg{width:20px;height:20px}
+  .ov-close{top:calc(16px + env(safe-area-inset-top));right:16px}
+  .ov-prev{left:12px;top:50%;transform:translateY(-50%)}
+  .ov-next{right:12px;top:50%;transform:translateY(-50%)}
+  .ov-prev:active{transform:translateY(-50%) scale(.92)}
+  .ov-next:active{transform:translateY(-50%) scale(.92)}
+  .ov-count{position:absolute;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;
+    transform:translateX(-50%);color:#F9E8D8;font-family:'Fraunces',serif;
+    font-style:italic;letter-spacing:.14em}
+
+  @media(min-width:768px){
+    section{padding:96px 0}
+    .section-head h2,.about h2{font-size:40px}
+    .hero h1{font-size:76px}
+    .reel{flex-basis:44%}
+    .services-grid{grid-template-columns:repeat(2,1fr)}
+    .masonry{columns:3;column-gap:16px}
+    .tile{margin-bottom:16px}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .step{flex-direction:column;gap:14px}
+    .final h2{font-size:52px}
+    .sticky-dm{left:auto;right:32px;width:300px}
+  }
+  @media(min-width:1024px){
+    section{padding:120px 0}
+    .hero{padding-top:calc(140px + env(safe-area-inset-top))}
+    .hero-grid{grid-template-columns:1.1fr .9fr}
+    .hero h1{font-size:92px}
+    .reel{flex-basis:31.5%}
+    .services-grid{grid-template-columns:repeat(4,1fr)}
+    .masonry{columns:4;column-gap:18px}
+    .tile{margin-bottom:18px}
+    .about-grid{grid-template-columns:.85fr 1.15fr}
+    .menu nav a{font-size:56px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .marquee-track{animation:none}
+    .rv{opacity:1;transform:none;transition:none}
+    .menu,.menu nav a,.sticky-dm,.btn,.reel,.tile,.service{transition:none}
+    .player-frame,.overlay img.full{animation:none}
+  }
+
+  .logo{display:flex;align-items:center;gap:10px}
+  .logo img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid #C2542B}
+  .final .yt-link{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-weight:800;color:#E8A58F;min-height:44px}
+  .final .yt-link svg{width:20px;height:20px}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap header-in">
+    <a class="logo" href="#" aria-label="Foram — Flavours Food, home">
+      <img src="assets/photos/profile.jpg" alt="Foram profile photo" width="38" height="38">
+      <span>Foram<span>.</span></span></a>
+    <button class="menu-btn" id="menuOpen" aria-label="Open menu" aria-haspopup="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h10"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-label="Menu">
+  <button class="menu-close" id="menuClose" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <nav>
+    <a href="#work" style="transition-delay:.05s"><small>01</small>Featured Reels</a>
+    <a href="#services" style="transition-delay:.12s"><small>02</small>Services</a>
+    <a href="#gallery" style="transition-delay:.19s"><small>03</small>Gallery</a>
+    <a href="#about" style="transition-delay:.26s"><small>04</small>About</a>
+    <a href="#collab" style="transition-delay:.33s"><small>05</small>Collaborate</a>
+  </nav>
+  <a class="btn" href="https://instagram.com/flavours_food_" target="_blank" rel="noopener">DM for Collab</a>
+  <p>@flavours_food_ · Ahmedabad</p>
+</div>
+
+<main>
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge"><i></i>Open for collabs</span>
+      <h1>Foram<em>.</em></h1>
+      <p class="role">Food Blogger · Ahmedabad</p>
+      <p class="tagline">Ahmedabad's tastiest corners, one reel at a time</p>
+      <p class="intro">I hunt down the city's best bites — from steaming jhol momos and
+        crispy dosas to hidden cafes and street-food gems — and share honest,
+        mouth-watering reels my audience actually saves and visits.</p>
+      <div class="chips"><span>Food Reviews</span><span>Cafe Finds</span><span>Street Food</span><span>Fashion</span><span>Lifestyle</span></div>
+      <div class="hero-ctas">
+        <a class="btn" href="https://instagram.com/flavours_food_" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+          DM for Collab</a>
+        <a class="btn ghost" href="#work">Watch my reels</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="frame">
+        <video id="heroVideo" data-src="assets/videos/reel-01.mp4" poster="assets/posters/reel-01.webp"
+               muted loop playsinline preload="none"
+               aria-label="Foram tasting jhol momos in Ahmedabad"></video>
+      </div>
+      <div class="float">Open for collabs<small>Restaurants · Cafes · Brands</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Creator stats">
+  <div class="wrap">
+    <div class="stats-row">
+      <div class="stat"><b><span class="count" data-target="2.5" data-decimals="1">0</span>K</b><span>Followers</span></div>
+      <div class="stat"><b><span class="count" data-target="392">0</span></b><span>Posts</span></div>
+      <div class="stat"><b><span class="count" data-target="6">0</span></b><span>Featured Reels</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Featured Reels</p>
+      <h2>Fresh from <em>my feed</em></h2>
+      <p>Recent food reels from Ahmedabad — momos, dosas, Korean street food,
+         budget menus and date-night spots. This is the style of content
+         your restaurant or brand can expect.</p>
+    </div>
+    <div class="carousel" id="carousel" aria-label="Featured reels, swipe sideways"></div>
+    <p class="work-note">Swipe to explore · tap a reel to watch full-screen. More on Instagram —
+      <a href="https://instagram.com/flavours_food_" target="_blank" rel="noopener">@flavours_food_</a>
+      and YouTube —
+      <a href="https://youtube.com/@flavours_food" target="_blank" rel="noopener">@flavours_food</a></p>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Services</p>
+      <h2>What I can create <em>for your brand</em></h2>
+      <p>Every collaboration is tailored to your menu, space and audience.
+         Here are the formats restaurants and cafes book most often.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service">
+        <span class="num">01</span>
+        <h3>Restaurant Reviews</h3>
+        <p>Honest, appetising review reels of your restaurant — signature dishes,
+           ambience and the full experience, told like a friend recommending it.</p>
+      </article>
+      <article class="service">
+        <span class="num">02</span>
+        <h3>Food Reels &amp; UGC</h3>
+        <p>Scroll-stopping short videos of your food in real, delicious action —
+           perfect for your own Instagram, ads and menu pages.</p>
+      </article>
+      <article class="service">
+        <span class="num">03</span>
+        <h3>Cafe &amp; Brand Promotions</h3>
+        <p>New cafe launches, menu drops and brand features that bring my
+           Ahmedabad audience through your door.</p>
+      </article>
+      <article class="service">
+        <span class="num">04</span>
+        <h3>Event Coverage</h3>
+        <p>Food festivals, pop-ups and launches covered live in reels and stories
+           while the buzz is still fresh.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Photo Gallery</p>
+      <h2>Plates worth <em>the trip</em></h2>
+      <p>A few favourite frames from recent food hunts — dosas, pizzas, coffee
+         and everything in between. Tap any photo to view it larger.</p>
+    </div>
+    <div class="masonry" id="photoGrid"></div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div class="about-media">
+      <picture>
+        <source srcset="assets/photos/photo-12.webp" type="image/webp">
+        <img src="assets/photos/photo-12.jpg" alt="A plate of colourful tostada bites at an Ahmedabad cafe" loading="lazy">
+      </picture>
+    </div>
+    <div>
+      <p class="eyebrow">About Me</p>
+      <h2>Hi, I'm Foram</h2>
+      <p>I'm a <strong>food blogger based in Ahmedabad</strong>, sharing the city's
+        best eats with a growing community of <strong>2,500+ followers</strong>
+        across <strong>392 posts</strong> — plus fashion and lifestyle moments
+        along the way.</p>
+      <p>From a ₹99 street-food menu to a romantic date-night dinner, I cover it
+        all with one rule: <strong>if I wouldn't recommend it to a friend, I
+        don't post it.</strong> That honesty is why my audience trusts my picks —
+        and why they actually show up at the places I feature.</p>
+      <p>Restaurants, cafes and brands work with me for <strong>reviews, reels,
+        promotions and event coverage</strong> — quick replies, honest content,
+        on-time delivery.</p>
+      <div class="chips" id="aboutChips"></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How to Collaborate</p>
+      <h2>Simple, from <em>DM to delivery</em></h2>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <span class="n">1</span>
+        <div>
+          <h3>DM your restaurant</h3>
+          <p>Message me on Instagram with your restaurant, cafe or product and the idea you have in mind.</p>
+        </div>
+      </article>
+      <article class="step">
+        <span class="n">2</span>
+        <div>
+          <h3>Discuss format &amp; rate</h3>
+          <p>We agree on the content format — review reel, UGC, promotion or event coverage — and a fair rate.</p>
+        </div>
+      </article>
+      <article class="step">
+        <span class="n">3</span>
+        <div>
+          <h3>Visit, shoot &amp; post</h3>
+          <p>I visit, taste, shoot in my natural style and post ready-to-share content on time.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="collab" class="final">
+  <div class="wrap">
+    <p class="eyebrow">Collaborate</p>
+    <h2>Let's put your food <em>on Ahmedabad's feed</em></h2>
+    <p>I'm currently open for restaurant reviews, cafe promotions, food UGC and
+       event coverage. Rates depend on the format — message me with your place
+       and idea, and I'll share a quote.</p>
+    <div class="chips">
+      <span class="chip">Restaurant Reviews</span>
+      <span class="chip">Cafe Promotions</span>
+      <span class="chip">Food UGC</span>
+      <span class="chip">Rates on Request</span>
+    </div>
+    <a class="btn" href="https://instagram.com/flavours_food_" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+      DM for Collab</a>
+    <br>
+    <a class="yt-link" href="https://youtube.com/@flavours_food" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10.5 9.5 5 2.5-5 2.5Z"/></svg>
+      Watch on YouTube — @flavours_food</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="serif">Foram<span>.</span></p>
+    <p>Food Blogger · Ahmedabad ·
+      <a href="https://instagram.com/flavours_food_" target="_blank" rel="noopener">@flavours_food_</a> ·
+      <a href="https://youtube.com/@flavours_food" target="_blank" rel="noopener">YouTube</a></p>
+    <p class="demo-credit">Demo website by <b>NEXORA</b></p>
+  </div>
+</footer>
+
+<div class="sticky-dm" id="stickyDm">
+  <a class="btn" href="https://instagram.com/flavours_food_" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+    DM for Collab</a>
+</div>
+
+<div class="overlay" id="player" role="dialog" aria-label="Video player">
+  <button class="ov-btn ov-close" id="playerClose" aria-label="Close player">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <div class="player-frame"><video id="playerVideo" playsinline loop></video></div>
+</div>
+
+<div class="overlay" id="lightbox" role="dialog" aria-label="Photo viewer">
+  <button class="ov-btn ov-close" id="lbClose" aria-label="Close photo viewer">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="ov-btn ov-prev" id="lbPrev" aria-label="Previous photo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <img class="full" id="lbImg" alt="">
+  <button class="ov-btn ov-next" id="lbNext" aria-label="Next photo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <div class="ov-count" id="lbCount"></div>
+</div>
+
+<script>
+(function(){
+
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- Data ---------- */
+  var reels = [
+    ["reel-01","Jhol Momos"],["reel-02","South Indian Dosa"],
+    ["reel-03","Korean Street Food"],["reel-04","\u20B999 Menu"],
+    ["reel-05","Date-Night Food"],["reel-06","Event Coverage"]
+  ];
+  var photos = [
+    ["photo-01","Benne Dosa","Crispy benne dosa with chutney at a South Indian spot in Ahmedabad"],
+    ["photo-05","Picante Pizza","Spicy Picante pizza in Ahmedabad"],
+    ["photo-09","Chinese Cravings","Chinese noodles and spring rolls in Ahmedabad"],
+    ["photo-12","Just Yumm","Colourful tostada bites at an Ahmedabad cafe"],
+    ["photo-02","Dosa Diaries","South Indian dosa plate with chutneys"],
+    ["photo-07","Paneer Comfort","Butter roti with paneer tikka masala"],
+    ["photo-11","Coffee Break","Starbucks coffee in Ahmedabad"],
+    ["photo-03","Thatte Idli","South Indian thatte idli and dosa spread"],
+    ["photo-06","Pizza Night","Picante pizza, fresh from the oven"],
+    ["photo-08","Spaghetti","Chilli-oil spaghetti at an Ahmedabad cafe"],
+    ["photo-10","Noodle Bowl","Chinese noodle bowl with spring rolls"],
+    ["photo-04","South Indian Soul","Golden dosa with sambar and chutney"],
+    ["photo-13","Pomodoro Pizza","Pomodoro pizza in Ahmedabad"]
+  ];
+  var categories = ["Restaurant Reviews","Cafe Finds","Street Food","Food Reels","Event Coverage","Ahmedabad Eats"];
+  var chipData = [
+    ["Restaurant Reviews",'<path d="M7 3v7a2 2 0 0 0 2 2v9M7 3v4M11 3v4M9 3v4"/><path d="M17 3c-1.7 1.2-2.5 3.4-2.5 5.5 0 2 1 3.5 2.5 3.5v9"/>'],
+    ["Cafe Hopping",'<path d="M4 9h13v6a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5Z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M7 5.5c0-1 .8-1 .8-2M11 5.5c0-1 .8-1 .8-2"/>'],
+    ["Street Food",'<path d="M4 10a8 8 0 0 1 16 0Z"/><path d="M3 14h18M5 18h14"/>'],
+    ["Food Reels & UGC",'<rect x="3" y="6" width="13" height="12" rx="3"/><path d="m16 10 5-3v10l-5-3"/>'],
+    ["Fashion & Lifestyle",'<path d="M12 20s-7-4.3-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.7-9 9-9 9Z"/>'],
+    ["Event Coverage",'<path d="M4 8h3l2-3h6l2 3h3v11H4Z"/><circle cx="12" cy="13" r="3.5"/>']
+  ];
+  var spark = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2Z"/></svg>';
+  var volOff = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="m16 9 6 6M22 9l-6 6"/></svg>';
+  var volOn  = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+
+  /* ---------- Marquee ---------- */
+  var track = document.getElementById("marqueeTrack");
+  var seq = categories.map(function(c){ return "<span>"+c+spark+"</span>"; }).join("");
+  track.innerHTML = seq + seq;
+
+  /* ---------- About chips ---------- */
+  document.getElementById("aboutChips").innerHTML = chipData.map(function(c){
+    return '<span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+c[1]+"</svg>"+c[0]+"</span>";
+  }).join("");
+
+  /* ---------- Build reel carousel ---------- */
+  var carousel = document.getElementById("carousel");
+  carousel.innerHTML = reels.map(function(r){
+    return '<figure class="reel" data-video="assets/videos/'+r[0]+'.mp4" data-label="'+r[1]+'" tabindex="0" role="button" aria-label="Watch '+r[1]+' reel full-screen">' +
+      '<video data-src="assets/videos/'+r[0]+'.mp4" poster="assets/posters/'+r[0]+'.webp" muted loop playsinline preload="none"></video>' +
+      '<span class="tag">'+r[1]+'</span>' +
+      '<button class="sound" aria-label="Toggle sound for '+r[1]+' reel">'+volOff+"</button></figure>";
+  }).join("");
+
+  /* ---------- Build gallery ---------- */
+  var grid = document.getElementById("photoGrid");
+  grid.innerHTML = photos.map(function(p,i){
+    return '<figure class="tile" tabindex="0" data-index="'+i+'" role="button" aria-label="View photo: '+p[1]+'">' +
+      "<picture><source srcset=\"assets/photos/"+p[0]+'.webp" type="image/webp">' +
+      '<img src="assets/photos/'+p[0]+'.jpg" alt="'+p[2]+'" loading="lazy"></picture>' +
+      "<figcaption>"+p[1]+"</figcaption></figure>";
+  }).join("");
+
+  /* ---------- Header blur on scroll ---------- */
+  var header = document.getElementById("siteHeader");
+  function onScroll(){ header.classList.toggle("scrolled", window.scrollY > 24); }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+  /* ---------- Full-screen menu ---------- */
+  var menu = document.getElementById("menu");
+  function setMenu(open){
+    menu.classList.toggle("open", open);
+    document.body.style.overflow = open ? "hidden" : "";
+  }
+  document.getElementById("menuOpen").addEventListener("click", function(){ setMenu(true); });
+  document.getElementById("menuClose").addEventListener("click", function(){ setMenu(false); });
+  menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ setMenu(false); }); });
+
+  /* ---------- Video visibility: load + play only when visible ---------- */
+  function watchVideo(video, threshold){
+    if(!("IntersectionObserver" in window)){
+      if(video.dataset.src) video.src = video.dataset.src;
+      return;
+    }
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          if(!video.src && video.dataset.src) video.src = video.dataset.src;
+          var p = video.play(); if(p) p.catch(function(){});
+        } else { video.pause(); }
+      });
+    }, {threshold: threshold, rootMargin:"80px 0px"}).observe(video);
+  }
+  watchVideo(document.getElementById("heroVideo"), .3);
+  var reelCards = Array.prototype.slice.call(carousel.querySelectorAll(".reel"));
+  reelCards.forEach(function(card){ watchVideo(card.querySelector("video"), .45); });
+
+  /* ---------- Sound: one video at a time ---------- */
+  function muteAllReels(){
+    reelCards.forEach(function(card){
+      card.querySelector("video").muted = true;
+      card.querySelector(".sound").innerHTML = volOff;
+    });
+  }
+  reelCards.forEach(function(card){
+    var btn = card.querySelector(".sound");
+    btn.addEventListener("click", function(e){
+      e.stopPropagation();
+      var v = card.querySelector("video");
+      var turnOn = v.muted;
+      muteAllReels();
+      if(turnOn){
+        if(!v.src && v.dataset.src) v.src = v.dataset.src;
+        v.muted = false;
+        var p = v.play(); if(p) p.catch(function(){});
+        btn.innerHTML = volOn;
+      }
+    });
+  });
+
+  /* ---------- Full-screen player ---------- */
+  var player = document.getElementById("player");
+  var playerVideo = document.getElementById("playerVideo");
+  function openPlayer(card){
+    muteAllReels();
+    playerVideo.src = card.dataset.video;
+    playerVideo.muted = false;
+    player.classList.add("open");
+    document.body.style.overflow = "hidden";
+    var p = playerVideo.play(); if(p) p.catch(function(){});
+  }
+  function closePlayer(){
+    player.classList.remove("open");
+    playerVideo.pause();
+    playerVideo.removeAttribute("src");
+    playerVideo.load();
+    document.body.style.overflow = "";
+  }
+  reelCards.forEach(function(card){
+    card.addEventListener("click", function(){ openPlayer(card); });
+    card.addEventListener("keydown", function(e){
+      if(e.key === "Enter" || e.key === " "){ e.preventDefault(); openPlayer(card); }
+    });
+  });
+  document.getElementById("playerClose").addEventListener("click", closePlayer);
+  player.addEventListener("click", function(e){ if(e.target === player) closePlayer(); });
+  playerVideo.addEventListener("click", function(){
+    if(playerVideo.paused) playerVideo.play(); else playerVideo.pause();
+  });
+
+  /* ---------- Lightbox with swipe ---------- */
+  var lightbox = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lbImg");
+  var lbCount = document.getElementById("lbCount");
+  var tiles = Array.prototype.slice.call(grid.querySelectorAll(".tile"));
+  var idx = 0;
+  function showPhoto(i){
+    idx = (i + photos.length) % photos.length;
+    lbImg.src = "assets/photos/" + photos[idx][0] + ".webp";
+    lbImg.alt = photos[idx][2];
+    lbCount.textContent = (idx + 1) + " / " + photos.length;
+  }
+  function openLb(i){
+    showPhoto(i);
+    lightbox.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function closeLb(){
+    lightbox.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+  tiles.forEach(function(tile, i){
+    tile.addEventListener("click", function(){ openLb(i); });
+    tile.addEventListener("keydown", function(e){
+      if(e.key === "Enter" || e.key === " "){ e.preventDefault(); openLb(i); }
+    });
+  });
+  document.getElementById("lbClose").addEventListener("click", closeLb);
+  document.getElementById("lbPrev").addEventListener("click", function(e){ e.stopPropagation(); showPhoto(idx - 1); });
+  document.getElementById("lbNext").addEventListener("click", function(e){ e.stopPropagation(); showPhoto(idx + 1); });
+  lightbox.addEventListener("click", function(e){ if(e.target === lightbox) closeLb(); });
+  var touchX = null;
+  lightbox.addEventListener("touchstart", function(e){ touchX = e.changedTouches[0].clientX; }, {passive:true});
+  lightbox.addEventListener("touchend", function(e){
+    if(touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if(Math.abs(dx) > 44) showPhoto(idx + (dx < 0 ? 1 : -1));
+    touchX = null;
+  }, {passive:true});
+
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){ closePlayer(); closeLb(); setMenu(false); }
+    if(lightbox.classList.contains("open")){
+      if(e.key === "ArrowLeft") showPhoto(idx - 1);
+      if(e.key === "ArrowRight") showPhoto(idx + 1);
+    }
+  });
+
+  /* ---------- Animated counters ---------- */
+  var counters = document.querySelectorAll(".count");
+  function runCounter(el){
+    var target = parseFloat(el.dataset.target);
+    var decimals = parseInt(el.dataset.decimals || "0", 10);
+    if(reduced){ el.textContent = target.toFixed(decimals); return; }
+    var start = null, dur = 1400;
+    function tick(ts){
+      if(!start) start = ts;
+      var t = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = (target * eased).toFixed(decimals);
+      if(t < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  if("IntersectionObserver" in window){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ runCounter(e.target); cio.unobserve(e.target); }
+      });
+    }, {threshold:.5});
+    counters.forEach(function(c){ cio.observe(c); });
+  } else {
+    counters.forEach(runCounter);
+  }
+
+  /* ---------- Sticky DM: after hero, hide at final CTA ---------- */
+  var sticky = document.getElementById("stickyDm");
+  var heroVisible = true, finalVisible = false;
+  function updateSticky(){
+    sticky.classList.toggle("show", !heroVisible && !finalVisible);
+  }
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(e){ heroVisible = e[0].isIntersecting; updateSticky(); },
+      {threshold:.12}).observe(document.getElementById("hero"));
+    new IntersectionObserver(function(e){ finalVisible = e[0].isIntersecting; updateSticky(); },
+      {threshold:.18}).observe(document.getElementById("collab"));
+  }
+
+  /* ---------- Scroll reveals with stagger ---------- */
+  if(!reduced && "IntersectionObserver" in window){
+    var targets = document.querySelectorAll(
+      ".section-head, .service, .step, .tile, .about-media, .about .chips, .stats-row, .final .wrap > *");
+    var rio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); rio.unobserve(e.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -32px 0px"});
+    var groups = {};
+    targets.forEach(function(el){
+      el.classList.add("rv");
+      var key = el.parentElement.className || "x";
+      groups[key] = (groups[key] || 0) + 1;
+      el.style.transitionDelay = Math.min((groups[key] - 1) % 4, 3) * 70 + "ms";
+      rio.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
