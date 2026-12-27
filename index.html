@@ -453,8 +453,8 @@
   <div class="wrap about-grid">
     <div class="about-media">
       <picture>
-        <source srcset="assets/photos/photo-12.webp" type="image/webp">
-        <img src="assets/photos/photo-12.jpg" alt="A plate of colourful tostada bites at an Ahmedabad cafe" loading="lazy">
+        <source srcset="assets/photos/photo-01.webp" type="image/webp">
+        <img src="assets/photos/photo-01.jpg" alt="Foram smiling with a thumbs up at a South Indian restaurant in Ahmedabad" loading="lazy" style="object-position:center 12%">
       </picture>
     </div>
     <div>
@@ -582,8 +582,8 @@
     ["reel-05","Date-Night Food"],["reel-06","Event Coverage"]
   ];
   var photos = [
-    ["photo-01","Benne Dosa","Crispy benne dosa with chutney at a South Indian spot in Ahmedabad"],
     ["photo-05","Picante Pizza","Spicy Picante pizza in Ahmedabad"],
+    ["photo-01","Benne Dosa","Foram enjoying crispy benne dosa at a South Indian spot in Ahmedabad"],
     ["photo-09","Chinese Cravings","Chinese noodles and spring rolls in Ahmedabad"],
     ["photo-12","Just Yumm","Colourful tostada bites at an Ahmedabad cafe"],
     ["photo-02","Dosa Diaries","South Indian dosa plate with chutneys"],
@@ -594,7 +594,9 @@
     ["photo-08","Spaghetti","Chilli-oil spaghetti at an Ahmedabad cafe"],
     ["photo-10","Noodle Bowl","Chinese noodle bowl with spring rolls"],
     ["photo-04","South Indian Soul","Golden dosa with sambar and chutney"],
-    ["photo-13","Pomodoro Pizza","Pomodoro pizza in Ahmedabad"]
+    ["photo-13","Pomodoro Pizza","Pomodoro pizza in Ahmedabad"],
+    ["posters/reel-01","Jhol Momos","Jhol momos in Ahmedabad"],
+    ["posters/reel-03","Korean Street Food","Korean street food in Ahmedabad"]
   ];
   var categories = ["Restaurant Reviews","Cafe Finds","Street Food","Food Reels","Event Coverage","Ahmedabad Eats"];
   var chipData = [
@@ -732,7 +734,7 @@
   var idx = 0;
   function showPhoto(i){
     idx = (i + photos.length) % photos.length;
-    lbImg.src = "assets/photos/" + photos[idx][0] + ".webp";
+    lbImg.src = (photos[idx][0].indexOf("/")>-1?"assets/":"assets/photos/") + photos[idx][0] + ".webp";
     lbImg.alt = photos[idx][2];
     lbCount.textContent = (idx + 1) + " / " + photos.length;
   }
